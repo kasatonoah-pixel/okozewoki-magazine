@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Okozewoki Magazine</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    /* ===== COLOR PALETTE =====
+       Primary: #1E40AF (Deep Blue – trust)
+       Secondary: #047857 (Green – growth & hope)
+       Accent: #F59E0B (Gold – action & donations)
+       Light BG: #F8FAFC
+       Dark Text: #0F172A
+    */
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      color: #0F172A;
+      background: #F8FAFC;
+      line-height: 1.6;
+    }
+
+    header {
+      padding: 90px 20px;
+      background: linear-gradient(135deg, #1E40AF, #047857);
+      color: white;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 42px;
+      margin-bottom: 20px;
+    }
+
+    header span {
+      color: #FACC15;
+    }
+
+    header p {
+      max-width: 800px;
+      margin: auto;
+      font-size: 18px;
+    }
+
+    section {
+      padding: 60px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    h2 {
+      text-align: center;
+      color: #1E40AF;
+      margin-bottom: 30px;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 30px;
+      padding: 14px 32px;
+      background: #F59E0B;
+      color: #111;
+      text-decoration: none;
+      border-radius: 10px;
+      font-weight: bold;
+    }
+
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: white;
+      padding: 30px;
+      border-radius: 14px;
+      text-align: center;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+    }
+
+    /* Donation section */
+    .donate {
+      background: white;
+      padding: 40px;
+      border-radius: 16px;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+    }
+
+    .donate ol {
+      text-align: left; /* LEFT ALIGNED */
+      max-width: 400px;
+      margin: 0 auto 20px auto;
+    }
+
+    .paypal-box {
+      text-align: center;
+      margin-top: 30px;
+    }
+
+    .paypal-btn {
+      background: #0070BA;
+      color: white;
+      padding: 14px 30px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: bold;
+      display: inline-block;
+    }
+
+    .terms {
+      text-align: center; /* CENTERED */
+      font-style: italic;
+      margin-top: 20px;
+      color: #475569;
+    }
+
+    footer {
+      background: #0F172A;
+      color: #CBD5E1;
+      text-align: center;
+      padding: 35px 20px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<header>
+  <h1>Supporting Vulnerable Children and Youths in Africa</h1>
+  <p>
+    Okozewoki (U) Ltd is a registered organization working to promote social welfare,
+    education, guidance, and sustainable development for children and youths across Africa who are affected
+    by poverty, violence, and neglect.
+  </p>
+  <a href="#donate" class="btn">Donate to Support a Child</a>
+</header>
+
+<!-- MISSION -->
+<section>
+  <h2>Our Mission</h2>
+  <p>
+    Okozewoki (U) Ltd aims to raise approximately <strong>$100 million</strong> through
+    donations, grants, subscriptions, and partnerships to finance programs
+    addressing the root causes of violence and poverty in society.
+  </p>
+</section>
+
+<!-- OBJECTIVES -->
+<section>
+  <h2>Our Objectives</h2>
+  <ul>
+    <li>Promote social welfare and community development</li>
+    <li>Support education and life skills training</li>
+    <li>Provide guidance and counselling to vulnerable youth</li>
+    <li>Empower children affected by violence and neglect</li>
+  </ul>
+  <p>
+    <strong>Company Registration:</strong> Okozewoki (U) Ltd — Reg. No. 176434 (Uganda)
+  </p>
+</section>
+
+<!-- SERVICES -->
+<section>
+  <h2>Our Services</h2>
+  <div class="services">
+    <div class="card">
+      <h3>Community Programs</h3>
+      <p>Youth empowerment and child protection initiatives.</p>
+    </div>
+    <div class="card">
+      <h3>Education Support</h3>
+      <p>Access to education and skills development.</p>
+    </div>
+    <div class="card">
+      <h3>Counselling Services</h3>
+      <p>Mental health and emotional support programs.</p>
+    </div>
+    <div class="card">
+      <h3>Sustainable Projects</h3>
+      <p>Land-based development for long-term impact.</p>
+    </div>
+  </div>
+</section>
+
+<!-- DONATE -->
+<section id="donate">
+  <h2>How to Donate</h2>
+
+  <div class="donate">
+    <h3>MTN Mobile Money</h3>
+    <ol>
+      <li>Dial <strong>*165#</strong></li>
+      <li>Select <strong>Payments</strong></li>
+      <li>Select <strong>Goods & Services</strong></li>
+      <li>Enter Merchant Code: <strong>OK550269</strong></li>
+      <li>Enter payment reference</li>
+      <li>Enter PIN and confirm</li>
+    </ol>
+
+    <div class="paypal-box">
+      <h3>Donate via PayPal</h3>
+      <a href="https://www.paypal.com/donate" target="_blank" class="paypal-btn">
+        Donate with PayPal
+      </a>
+    </div>
+
+    <p class="terms">Terms and conditions apply</p>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section>
+  <h2>Contact Us</h2>
+  <p style="text-align:center;">
+    📧 Email: <a href="mailto:infookozewoki@gmail.com">infookozewoki@gmail.com</a><br>
+    ☎ Phone: +256 414 672518 / +256 766 666 909
+  </p>
+</section>
+
+<!-- PROGRAM PHOTOS -->
+<section>
+  <h2>Our Programs in Action</h2>
+  <p style="text-align:center; max-width:800px; margin:0 auto 30px auto;">
+    Below are images showing the real challenges faced by vulnerable children and youths,
+    including hunger and extreme hardship, and the urgent need for support.
+  </p>
+
+  <div class="services">
+    <div class="card">
+      <img src="children1.jpg" alt="Crying and hungry children in need of support" style="width:100%; border-radius:12px; margin-bottom:10px;">
+      <p>Hungry and distressed children needing food, protection, and care.</p>
+    </div>
+
+    <div class="card">
+      <img src="children2.jpg" alt="Starving child in poor living conditions" style="width:100%; border-radius:12px; margin-bottom:10px;">
+      <p>Extreme poverty affecting young children in vulnerable communities.</p>
+    </div>
+
+    <div class="card">
+      <img src="youth1.jpg" alt="Needy youth asking for help" style="width:100%; border-radius:12px; margin-bottom:10px;">
+      <p>Youths affected by poverty and neglect seeking support and opportunity.</p>
+    </div>
+
+    <div class="card">
+      <img src="hands1.jpg" alt="Children raising hands for food and assistance" style="width:100%; border-radius:12px; margin-bottom:10px;">
+      <p>Children reaching out for help, food, and hope.</p>
+    </div>
+
+    <div class="card">
+      <img src="hands2.jpg" alt="Open hands symbolizing need and hope" style="width:100%; border-radius:12px; margin-bottom:10px;">
+      <p>Open hands symbolizing need, unity, and hope for a better future.</p>
+    </div>
+  </div>
+
+  <p style="text-align:center; margin-top:20px; font-style:italic; color:#475569;">
+    These images represent real-life hardship. Your donation helps transform lives.
+  </p>
+</section>
+
+<!-- BANK DONATIONS -->
+<section>
+  <h2>Bank Donation Options</h2>
+  <div class="donate">
+    <p><strong>UBA Bank</strong><br>Account Name: Okozewoki (U) Ltd<br>Account Number: __________</p>
+    <p><strong>Stanbic Bank</strong><br>Account Name: Okozewoki (U) Ltd<br>Account Number: __________</p>
+    <p><strong>Centenary Bank</strong><br>Account Name: Okozewoki (U) Ltd<br>Account Number: __________</p>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>
+    Plot 264, Block No. 8 near Rubaga Cathedral, Off Kasirye Road,<br>
+    P.O Box 9773, Kampala
+  </p>
+  <p>
+    © 2026 www.okozewoki.com.ormagazine — All rights reserved.
+  </p>
+</footer>
+
+</body>
+</html>
